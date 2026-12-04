@@ -3,8 +3,19 @@ name: Build Nakshatra Pocket Translator APK
 on:
   push:
     branches: [main]
+    paths:
+      - 'settings.gradle.kts'
+      - 'build.gradle.kts'
+      - 'app/**'
+      - 'gradle/**'
+      - '.github/workflows/android-apk.yml'
   pull_request:
     branches: [main]
+    paths:
+      - 'settings.gradle.kts'
+      - 'build.gradle.kts'
+      - 'app/**'
+      - 'gradle/**'
   workflow_dispatch:
 
 permissions:
