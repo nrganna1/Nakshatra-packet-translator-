@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Nakshatra Pocket Translator</string>
+    <string name="app_subtitle_te">నక్షత్ర • తక్షణ అనువాదకుడు</string>
+    <string name="notification_channel_name">Continuous Voice Listening</string>
+    <string name="notification_channel_desc">Keeps microphone listening active for live translation while screen is locked</string>
+    <string name="notification_listening_title">Nakshatra Listening Active</string>
+    <string name="notification_action_stop">Stop</string>
+    <string name="start_listening">Start Listening</string>
+    <string name="stop_listening">Stop Listening</string>
+    <string name="background_mode_label">Background Mode</string>
+    <string name="background_mode_desc">Continue listening when screen is locked</string>
+    <string name="translate_button">Translate</string>
+    <string name="speak_button">Speak</string>
+    <string name="copy_button">Copy</string>
+</resources>

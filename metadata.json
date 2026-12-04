@@ -1,0 +1,6 @@
+{
+  "name": "Nakshatra Pocket Translator",
+  "description": "Continuous Telugu, English, and Hindi voice & text translator with background lock-screen listening and natural female voice output.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
