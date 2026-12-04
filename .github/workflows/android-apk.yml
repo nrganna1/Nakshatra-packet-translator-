@@ -8,6 +8,7 @@ on:
       - 'build.gradle.kts'
       - 'app/**'
       - 'gradle/**'
+      - '.github/workflows/**'
   pull_request:
     branches: [main]
     paths:
