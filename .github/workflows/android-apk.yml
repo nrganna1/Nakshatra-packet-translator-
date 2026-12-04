@@ -8,7 +8,6 @@ on:
       - 'build.gradle.kts'
       - 'app/**'
       - 'gradle/**'
-      - '.github/workflows/android-apk.yml'
   pull_request:
     branches: [main]
     paths:
